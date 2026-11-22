@@ -25,7 +25,7 @@
     alt="GitHub Streak"
   />
 
-## 📈 GitHub Contribution Activity
+## GitHub Contribution Activity
 
 [![Frouen's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=WenDEVLIFE&theme=dracula&hide_border=true)](https://github.com/WenDEVLIFE)
 </div>
