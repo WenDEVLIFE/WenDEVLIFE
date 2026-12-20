@@ -1,7 +1,7 @@
 # Frouen M. Medina Jr. — Mobile Developer | Web Developer | Data Analyst | Machine Learning
 
 <p align="left">
-  Currently a 4th-year student at Philippine Women's College of Davao. I love creating applications and mobile games, using my skills to help businesses grow and to build my freelance career.
+Currently a Software Engineering-focused developer with a background in Information Technology, passionate about building innovative applications, mobile solutions, and software systems. I enjoy turning ideas into practical solutions that help businesses improve their operations and grow through technology. Alongside my academic journey, I continue to develop my skills through freelance projects, real-world development experience, and exploring emerging technologies, particularly in AI and software engineering.
 </p>
 
 ---
